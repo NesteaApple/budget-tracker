@@ -14,7 +14,7 @@ A beautiful, sleek, and feature-rich budget tracking application built with Flut
 ## 🛠️ System Architecture
 * **Frontend:** Flutter (Dart)
 * **Local Database:** SQLite (`sqflite`)
-* **Backend API:** Laravel 11 (PHP)
+* **Backend API:** [Laravel 12 (PHP)](https://github.com/NesteaApple/budget-backend)
 * **Cloud Database:** MySQL (via Laragon)
 * **State & Network:** `connectivity_plus`, `http`, `shared_preferences`
 
@@ -25,7 +25,7 @@ A beautiful, sleek, and feature-rich budget tracking application built with Flut
 To test the offline-to-online sync features reliably (bypassing strict university Wi-Fi firewalls), we utilize a direct Mobile Hotspot testing environment.
 
 ### Part 1: The Backend (Laravel)
-1. Clone the backend repository and run standard Laravel setup (`composer install`, `.env` configuration).
+1. Clone the [backend repository](https://github.com/NesteaApple/budget-backend) and run standard Laravel setup (`composer install`, `.env` configuration).
 
 2. Connect your laptop to your mobile phone's Wi-Fi Hotspot.
 
